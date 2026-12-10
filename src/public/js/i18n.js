@@ -160,9 +160,25 @@ const TRANSLATIONS = {
         "glbl.4": "Estantería LED",
         "glbl.5": "Rótulo personalizado",
 
+        // FUNDING (LEADER)
+        "funding.program": "PEPAC 2023-2027 – Programa LEADER de Desarrollo Rural",
+        "funding.title": "Proyecto cofinanciado por ayudas LEADER",
+        "funding.sub": "Ayudas LEADER para la ejecución de las operaciones conforme a las Estrategias de Desarrollo Local Participativas",
+        "funding.promoter": "Promotor",
+        "funding.project": "Proyecto",
+        "funding.file": "Núm. expediente",
+        "funding.desc": "Descripción de la actuación",
+        "funding.type": "Tipo de ayuda",
+        "funding.operation": "Tipo de operación",
+        "funding.amount": "Importe total de la ayuda",
+        "funding.annuities": "Distribución por anualidades",
+
         // FOOTER
         "footer.rights": "Todos los derechos reservados",
         "footer.tagline": "Piezas Únicas Artesanas",
+        "footer.legal": "Aviso legal",
+        "footer.privacy": "Privacidad",
+        "footer.cookies": "Cookies",
     },
 
     val: {
@@ -325,9 +341,25 @@ const TRANSLATIONS = {
         "glbl.4": "Prestatgeria LED",
         "glbl.5": "Rètol personalitzat",
 
+        // FUNDING (LEADER)
+        "funding.program": "PEPAC 2023-2027 – Programa LEADER de Desenvolupament Rural",
+        "funding.title": "Projecte cofinançat per ajudes LEADER",
+        "funding.sub": "Ajudes LEADER per a l'execució de les operacions conforme a les Estratègies de Desenvolupament Local Participatiu",
+        "funding.promoter": "Promotor",
+        "funding.project": "Projecte",
+        "funding.file": "Núm. expedient",
+        "funding.desc": "Descripció de l'actuació",
+        "funding.type": "Tipus d'ajuda",
+        "funding.operation": "Tipus d'operació",
+        "funding.amount": "Import total de l'ajuda",
+        "funding.annuities": "Distribució per anualitats",
+
         // FOOTER
         "footer.rights": "Tots els drets reservats",
         "footer.tagline": "Peces Úniques Artesanes",
+        "footer.legal": "Avís legal",
+        "footer.privacy": "Privacitat",
+        "footer.cookies": "Cookies",
     }
 };
 

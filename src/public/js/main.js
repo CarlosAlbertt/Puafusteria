@@ -61,3 +61,6 @@ navLinks.querySelectorAll('a').forEach(link => {
         document.body.style.overflow = '';
     });
 });
+
+// Set footer year dynamically
+document.querySelectorAll('.js-year').forEach(el => el.textContent = new Date().getFullYear());
