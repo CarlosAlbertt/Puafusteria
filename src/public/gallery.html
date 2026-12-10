@@ -1124,10 +1124,32 @@
         <span class="back-text" data-i18n-gallery="back.text">Cada peça, una història</span>
     </div>
 
+    <!-- FINANCIACIÓN LEADER -->
+    <section class="funding" aria-labelledby="funding-title">
+        <div class="funding-inner">
+            <div class="funding-logos">
+                <img class="funding-logo funding-logo--eu" src="img/funding/cofinanciado-ue.webp" width="1031" height="240" alt="Cofinanciado por la Unión Europea">
+                <img class="funding-logo funding-logo--gva" src="img/funding/generalitat-valenciana.webp" width="573" height="240" alt="Generalitat Valenciana">
+            </div>
+            <h2 id="funding-title" class="funding-title" data-i18n-gallery="funding.title">Projecte cofinançat per ajudes LEADER</h2>
+            <figure class="funding-plaque">
+                <img src="img/funding/placa-leader.webp" width="1200" height="793" loading="lazy" alt="Placa LEADER. Ayudas LEADER para la ejecución de las operaciones conforme a las Estrategias de Desarrollo Local Participativas. Promueve: Alejandro Nebot Martí. Proyecto: Pua Fusteria. PEPAC 2023-2027 – Programa LEADER de Desarrollo Rural.">
+            </figure>
+            <p class="funding-sub" data-i18n-gallery="funding.sub">Projecte cofinançat per la Unió Europea a través del Fons Europeu Agrícola de Desenvolupament Rural (FEADER), el Ministeri d'Agricultura, Pesca i Alimentació i la Generalitat Valenciana.</p>
+            <table class="funding-table">
+                <tbody>
+                <tr><th scope="row" data-i18n-gallery="funding.desc">Descripció</th><td data-i18n-gallery="funding.desc.text">Fusteria artesana de fusta, restauració i creació de mobiliari.</td></tr>
+                <tr><th scope="row" data-i18n-gallery="funding.goal">Objectiu</th><td data-i18n-gallery="funding.goal.text">Creació d'una microempresa no agrària en el medi rural de Benlloc (Castelló).</td></tr>
+                <tr><th scope="row" data-i18n-gallery="funding.result">Resultat</th><td data-i18n-gallery="funding.result.text">Taller de fusteria en funcionament a Benlloc, amb serveis de restauració, fabricació a mida i peces de catàleg.</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
     <!-- FOOTER -->
     <footer>
         <div class="f-logo">Pua / Fusteria</div>
-        <div class="f-center">Carrer Remur, 51 · Benlloc, Castelló<br>© 2025 Pua Fusteria · <span data-i18n-gallery="footer.rights">Tots els drets reservats</span></div>
+        <div class="f-center">Carrer Remur, 51 · Benlloc, Castelló<br>© <span class="js-year">2026</span> Pua Fusteria · <span data-i18n-gallery="footer.rights">Tots els drets reservats</span><br><a href="aviso-legal.html" class="f-legal" data-i18n-gallery="footer.legal">Avís legal</a> · <a href="privacidad.html" class="f-legal" data-i18n-gallery="footer.privacy">Privacitat</a> · <a href="cookies.html" class="f-legal" data-i18n-gallery="footer.cookies">Cookies</a></div>
         <div class="f-right"><a href="https://www.instagram.com/puafusteria/" target="_blank"
                 style="color:rgba(248,243,235,.22);text-decoration:none">@puafusteria</a></div>
     </footer>
@@ -1158,6 +1180,9 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
     <script>
+        // Set footer year dynamically
+        document.querySelectorAll('.js-year').forEach(el => el.textContent = new Date().getFullYear());
+
         // ── Cursor ────────────────────────────────────────────────
         const cur = document.getElementById('cursor');
         const ring = document.getElementById('cursorRing');
@@ -1303,6 +1328,17 @@
                 "back.link": "Volver al inicio",
                 "back.text": "Cada pieza, una historia",
                 "footer.rights": "Todos los derechos reservados",
+                "footer.legal": "Aviso legal",
+                "footer.privacy": "Privacidad",
+                "footer.cookies": "Cookies",
+                "funding.title": "Proyecto cofinanciado por ayudas LEADER",
+                "funding.sub": "Proyecto cofinanciado por la Unión Europea a través del Fondo Europeo Agrícola de Desarrollo Rural (FEADER), el Ministerio de Agricultura, Pesca y Alimentación y la Generalitat Valenciana.",
+                "funding.desc": "Descripción",
+                "funding.desc.text": "Carpintería artesana de madera, restauración y creación de mobiliario.",
+                "funding.goal": "Objetivo",
+                "funding.goal.text": "Creación de una microempresa no agraria en el medio rural de Benlloc (Castelló).",
+                "funding.result": "Resultado",
+                "funding.result.text": "Taller de carpintería en funcionamiento en Benlloc, con servicios de restauración, fabricación a medida y piezas de catálogo.",
             },
             val: {
                 "hero.tag": "Treballs realitzats · Peces úniques",
@@ -1318,6 +1354,17 @@
                 "back.link": "Tornar a l'inici",
                 "back.text": "Cada peça, una història",
                 "footer.rights": "Tots els drets reservats",
+                "footer.legal": "Avís legal",
+                "footer.privacy": "Privacitat",
+                "footer.cookies": "Cookies",
+                "funding.title": "Projecte cofinançat per ajudes LEADER",
+                "funding.sub": "Projecte cofinançat per la Unió Europea a través del Fons Europeu Agrícola de Desenvolupament Rural (FEADER), el Ministeri d'Agricultura, Pesca i Alimentació i la Generalitat Valenciana.",
+                "funding.desc": "Descripció",
+                "funding.desc.text": "Fusteria artesana de fusta, restauració i creació de mobiliari.",
+                "funding.goal": "Objectiu",
+                "funding.goal.text": "Creació d'una microempresa no agrària en el medi rural de Benlloc (Castelló).",
+                "funding.result": "Resultat",
+                "funding.result.text": "Taller de fusteria en funcionament a Benlloc, amb serveis de restauració, fabricació a mida i peces de catàleg.",
             }
         };
 

@@ -160,9 +160,22 @@ const TRANSLATIONS = {
         "glbl.4": "Estantería LED",
         "glbl.5": "Rótulo personalizado",
 
+        // FUNDING (LEADER)
+        "funding.title": "Proyecto cofinanciado por ayudas LEADER",
+        "funding.sub": "Proyecto cofinanciado por la Unión Europea a través del Fondo Europeo Agrícola de Desarrollo Rural (FEADER), el Ministerio de Agricultura, Pesca y Alimentación y la Generalitat Valenciana.",
+        "funding.desc": "Descripción",
+        "funding.desc.text": "Carpintería artesana de madera, restauración y creación de mobiliario.",
+        "funding.goal": "Objetivo",
+        "funding.goal.text": "Creación de una microempresa no agraria en el medio rural de Benlloc (Castelló).",
+        "funding.result": "Resultado",
+        "funding.result.text": "Taller de carpintería en funcionamiento en Benlloc, con servicios de restauración, fabricación a medida y piezas de catálogo.",
+
         // FOOTER
         "footer.rights": "Todos los derechos reservados",
         "footer.tagline": "Piezas Únicas Artesanas",
+        "footer.legal": "Aviso legal",
+        "footer.privacy": "Privacidad",
+        "footer.cookies": "Cookies",
     },
 
     val: {
@@ -325,9 +338,22 @@ const TRANSLATIONS = {
         "glbl.4": "Prestatgeria LED",
         "glbl.5": "Rètol personalitzat",
 
+        // FUNDING (LEADER)
+        "funding.title": "Projecte cofinançat per ajudes LEADER",
+        "funding.sub": "Projecte cofinançat per la Unió Europea a través del Fons Europeu Agrícola de Desenvolupament Rural (FEADER), el Ministeri d'Agricultura, Pesca i Alimentació i la Generalitat Valenciana.",
+        "funding.desc": "Descripció",
+        "funding.desc.text": "Fusteria artesana de fusta, restauració i creació de mobiliari.",
+        "funding.goal": "Objectiu",
+        "funding.goal.text": "Creació d'una microempresa no agrària en el medi rural de Benlloc (Castelló).",
+        "funding.result": "Resultat",
+        "funding.result.text": "Taller de fusteria en funcionament a Benlloc, amb serveis de restauració, fabricació a mida i peces de catàleg.",
+
         // FOOTER
         "footer.rights": "Tots els drets reservats",
         "footer.tagline": "Peces Úniques Artesanes",
+        "footer.legal": "Avís legal",
+        "footer.privacy": "Privacitat",
+        "footer.cookies": "Cookies",
     }
 };
 
