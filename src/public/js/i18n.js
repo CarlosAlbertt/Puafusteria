@@ -161,11 +161,8 @@ const TRANSLATIONS = {
         "glbl.5": "Rótulo personalizado",
 
         // FUNDING (LEADER)
-        "funding.program": "PEPAC 2023-2027 – Programa LEADER de Desarrollo Rural",
-        "funding.title": "Ayudas LEADER para la ejecución de las operaciones conforme a las Estrategias de Desarrollo Local Participativas",
+        "funding.title": "Proyecto cofinanciado por ayudas LEADER",
         "funding.sub": "Proyecto cofinanciado por la Unión Europea a través del Fondo Europeo Agrícola de Desarrollo Rural (FEADER), el Ministerio de Agricultura, Pesca y Alimentación y la Generalitat Valenciana.",
-        "funding.promoter": "Promueve",
-        "funding.project": "Proyecto",
         "funding.desc": "Descripción",
         "funding.desc.text": "Carpintería artesana de madera, restauración y creación de mobiliario.",
         "funding.goal": "Objetivo",
@@ -342,11 +339,8 @@ const TRANSLATIONS = {
         "glbl.5": "Rètol personalitzat",
 
         // FUNDING (LEADER)
-        "funding.program": "PEPAC 2023-2027 – Programa LEADER de Desenvolupament Rural",
-        "funding.title": "Ajudes LEADER per a l'execució de les operacions conforme a les Estratègies de Desenvolupament Local Participatiu",
+        "funding.title": "Projecte cofinançat per ajudes LEADER",
         "funding.sub": "Projecte cofinançat per la Unió Europea a través del Fons Europeu Agrícola de Desenvolupament Rural (FEADER), el Ministeri d'Agricultura, Pesca i Alimentació i la Generalitat Valenciana.",
-        "funding.promoter": "Promou",
-        "funding.project": "Projecte",
         "funding.desc": "Descripció",
         "funding.desc.text": "Fusteria artesana de fusta, restauració i creació de mobiliari.",
         "funding.goal": "Objectiu",

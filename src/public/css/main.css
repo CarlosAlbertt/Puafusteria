@@ -2050,14 +2050,6 @@ footer {
     text-align: center;
 }
 
-.funding-program {
-    font-family: 'Jost', sans-serif;
-    font-size: .7rem;
-    letter-spacing: .2em;
-    text-transform: uppercase;
-    color: var(--bark);
-    margin-bottom: .8rem;
-}
 
 .funding-title {
     font-family: 'Cormorant Garamond', serif;
@@ -2123,12 +2115,18 @@ footer {
     height: 56px;
 }
 
-.funding-logo--leader {
-    height: 44px;
+/* The GAL plaque is shown as provided, framed like a printed sign */
+.funding-plaque {
+    max-width: 680px;
+    margin: 0 auto 2rem;
 }
 
-.funding-program {
-    margin: 1.8rem 0 0;
+.funding-plaque img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background: #fff;
+    box-shadow: 0 10px 30px rgba(26, 18, 10, .12);
 }
 
 @media (max-width: 768px) {
