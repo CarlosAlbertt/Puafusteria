@@ -1,10 +1,16 @@
 // Opens every public page in headless Chromium against a running server and fails on
 // JavaScript errors, same-origin console errors, failed same-origin requests
 // or i18n keys missing from a language.
+const fs = require('fs');
+const path = require('path');
 const { chromium } = require('playwright');
 
 const BASE_URL = process.env.BASE_URL || 'http://localhost:3000';
-const PAGES = (process.env.SMOKE_PAGES || '/,/gallery.html').split(',');
+const PUBLIC_DIR = path.join(__dirname, '..', '..', 'src', 'public');
+// By default every top-level public page is checked, so new pages are covered automatically.
+const PAGES = process.env.SMOKE_PAGES
+    ? process.env.SMOKE_PAGES.split(',')
+    : fs.readdirSync(PUBLIC_DIR).filter((f) => f.endsWith('.html')).map((f) => (f === 'index.html' ? '/' : `/${f}`));
 
 (async () => {
     const browser = await chromium.launch();
