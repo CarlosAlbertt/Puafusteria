@@ -1,0 +1,76 @@
+# Quality gate for the public site. Vercel deploys every commit on main to production,
+# so main must only receive changes through pull requests where this workflow passes
+# (enforced by a branch ruleset on main that requires the "verify" check).
+name: CI
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Pinned so CI runs are reproducible; installed only in CI, not added to package.json,
+  # so production deployments on Vercel are not affected.
+  PLAYWRIGHT_VERSION: 1.65.2
+
+jobs:
+  verify:
+    name: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Block draft placeholders
+        run: node scripts/ci/check-placeholders.js
+
+      - name: Check JavaScript syntax
+        run: |
+          for f in server.js src/public/js/*.js scripts/ci/*.js; do
+            node --check "$f"
+          done
+
+      - name: Check internal links and anchors
+        run: node scripts/ci/check-links.js
+
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+
+      - name: Install Playwright (CI only)
+        run: |
+          npm install --no-save --no-audit --no-fund playwright@${PLAYWRIGHT_VERSION}
+          npx playwright install --with-deps chromium
+
+      - name: Start server
+        run: |
+          PORT=3000 node server.js > server.log 2>&1 &
+          for i in $(seq 1 30); do
+            curl -sf http://localhost:3000/ping > /dev/null && exit 0
+            sleep 1
+          done
+          echo "Server did not start"; cat server.log; exit 1
+
+      - name: Smoke test pages
+        run: node scripts/ci/smoke-test.js
+        env:
+          BASE_URL: http://localhost:3000
+
+      - name: Show server log on failure
+        if: failure()
+        run: cat server.log || true
