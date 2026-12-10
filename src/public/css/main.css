@@ -1197,7 +1197,8 @@ footer {
 }
 
 .f-legal {
-    color: inherit;
+    /* Legal links must be easy to find (LSSI art. 10): higher contrast than the surrounding footer text */
+    color: rgba(248, 243, 235, .6);
     text-decoration: none;
     transition: color .2s
 }
@@ -2107,11 +2108,27 @@ footer {
     color: var(--char);
 }
 
-mark.funding-todo {
-    background: var(--sand);
-    color: var(--char);
-    padding: .1rem .4rem;
-    border-radius: 2px;
+/* EU emblem goes first and is never smaller than the other logos (Reg. (EU) 2022/129, Annex II) */
+.funding-logos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem 2.5rem;
+    margin-bottom: 2.2rem;
+}
+
+.funding-logo {
+    width: auto;
+    height: 56px;
+}
+
+.funding-logo--leader {
+    height: 44px;
+}
+
+.funding-program {
+    margin: 1.8rem 0 0;
 }
 
 @media (max-width: 768px) {
